@@ -1,0 +1,45 @@
+# Archivos específicos de usuario de Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Directorios de compilación y resultados
+[Bb]in/
+[Oo]bj/
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# Paquetes y artefactos de compilación
+*.nupkg
+*.dll
+*.exe
+*.pdb
+*.msi
+
+# Archivos de configuración de IDEs
+.idea/
+.vs/
+.vscode/
+*.csproj.user
+*.vbproj.user
+
+# Archivos generados por la aplicación
+routes.json
+reporte_diario.txt
+
+# Archivos de sistema operativo
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Archivos de configuración local y secretos
+secrets.json
+appsettings.Development.json

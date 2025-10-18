@@ -1,0 +1,46 @@
+--- 📄 Reporte Diario de TransporteRD con Turnos ---
+Fecha: 18/10/2025 14:16
+
+=== REPORTE POR TURNOS ===
+Fecha: 18/10/2025
+
+Mañana (6:00-12:00):
+  Rutas activas: 2
+  Total pasajeros: 8
+  Ganancias: $400.00
+  Rutas sobrecupadas: 0
+  Ocupación promedio: 10.0%
+
+Tarde (12:00-18:00):
+  Rutas activas: 0
+  Total pasajeros: 0
+  Ganancias: $0.00
+  Rutas sobrecupadas: 0
+
+Noche (18:00-6:00):
+  Rutas activas: 1
+  Total pasajeros: 2
+  Ganancias: $80.00
+  Rutas sobrecupadas: 0
+  Ocupación promedio: 5.0%
+
+
+--- 📋 DETALLES POR RUTA ---
+🚌 Ruta: Zaaack - Mañana (6:00-12:00)
+   💰 Ganancias: $400.00
+   👥 Pasajeros: 8/40
+   📈 Ocupación: 20.0%
+   ⚠️  Estado: Normal
+
+🚌 Ruta: ZAGAZO - Mañana (6:00-12:00)
+   💰 Ganancias: $0.00
+   👥 Pasajeros: 0/40
+   📈 Ocupación: 0.0%
+   ⚠️  Estado: Normal
+
+🚌 Ruta: DOC - Noche (18:00-6:00)
+   💰 Ganancias: $80.00
+   👥 Pasajeros: 2/40
+   📈 Ocupación: 5.0%
+   ⚠️  Estado: Normal
+
